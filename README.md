@@ -85,7 +85,7 @@ C# ve .NET eğitim kampında yaptığım projeler.
 ## 🛠️ Kullandığım Teknolojiler
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,godot,cs,dotnet,python,fastapi,flask,html,css,js,sqlite,git,github,vscode&perline=7" />
+  <img src="https://skillicons.dev/icons?i=unity,godot,cs,dotnet,python,fastapi,flask,html,css,js,sqlite,git,github,vscode&perline=7" alt="Unity, Godot, C#, .NET, Python, FastAPI, Flask, HTML, CSS, JavaScript, SQLite, Git, GitHub, VS Code" />
 </p>
 
 ---
