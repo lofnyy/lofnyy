@@ -93,8 +93,11 @@ C# ve .NET eğitim kampında yaptığım projeler.
 ## 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lofnyy&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lofnyy&layout=compact&langs_count=6&hide_border=true&theme=tokyonight" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lofnyy&theme=tokyonight" alt="GitHub istatistikleri" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lofnyy&theme=tokyonight" alt="En çok kullanılan diller" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lofnyy&theme=tokyonight&hide_border=true" alt="GitHub katkı serisi" />
 </p>
 
 ---
