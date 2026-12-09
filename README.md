@@ -63,10 +63,10 @@ Hesap oluşturma, arkadaşlık isteği, grup sohbeti ve dosya gönderme özellik
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [Kişisel Asistan](https://github.com/lofnyy/persenal-asistant)
-Terminalden komutla YouTube/Google araması, dosya bulma, dosya taşıma ve program açma yapan Python tabanlı kişisel asistan.
+### 🏁 [DashFRC](https://github.com/lofnyy/dashfrc)
+**FRC takımları için yönetim platformu.** Takım kurma ve katılma istekleri, Kanban + takvimli görev panosu, takım içi sosyal akış, eğitim içerikleri, yapay zeka asistanı ve FRC mini oyunları. Türkçe/İngilizce.
 
-`Python`
+`React` `Vite` `Supabase` `Tailwind CSS`
 
 </td>
 <td width="50%" valign="top">
@@ -85,7 +85,7 @@ C# ve .NET eğitim kampında yaptığım projeler.
 ## 🛠️ Kullandığım Teknolojiler
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,godot,cs,dotnet,python,fastapi,flask,html,css,js,sqlite,git,github,vscode&perline=7" alt="Unity, Godot, C#, .NET, Python, FastAPI, Flask, HTML, CSS, JavaScript, SQLite, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=unity,godot,cs,dotnet,python,fastapi,flask,html,css,js,react,vite,tailwind,supabase,sqlite,git,github,vscode&perline=9" alt="Unity, Godot, C#, .NET, Python, FastAPI, Flask, HTML, CSS, JavaScript, React, Vite, Tailwind CSS, Supabase, SQLite, Git, GitHub, VS Code" />
 </p>
 
 ---
