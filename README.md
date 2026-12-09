@@ -53,23 +53,15 @@ Güç, sömürü ve isyan üzerine **hikâye odaklı bir macera oyunu**. Bir kir
 </td>
 <td width="50%" valign="top">
 
-### 💬 [Chating-applink](https://github.com/lofnyy/Chating-applink)
-Hesap oluşturma, arkadaşlık isteği, grup sohbeti ve dosya gönderme özellikleri olan **masaüstü sohbet uygulaması**. Kendi client/server mimarisiyle çalışıyor.
-
-`Python` `Tkinter` `Socket`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### 🏁 [DashFRC](https://github.com/lofnyy/dashfrc)
 **FRC takımları için yönetim platformu.** Takım kurma ve katılma istekleri, Kanban + takvimli görev panosu, takım içi sosyal akış, eğitim içerikleri, yapay zeka asistanı ve FRC mini oyunları. Türkçe/İngilizce.
 
 `React` `Vite` `Supabase` `Tailwind CSS`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 🧩 [C# .NET Training Camp](https://github.com/lofnyy/CSarp.NetTrainingCamp)
 C# ve .NET eğitim kampında yaptığım projeler.
